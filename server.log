@@ -1,0 +1,82 @@
+
+> gemini-reading-nook@0.1.0 dev
+> next dev
+
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /Users/mohshima/package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * /Users/mohshima/Desktop/geminicli/gemini-reading-nook/package-lock.json
+
+   ▲ Next.js 15.5.4
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.3.41:3000
+
+ ✓ Starting...
+ ✓ Ready in 1371ms
+ ○ Compiling /bookshelf ...
+ ✓ Compiled /bookshelf in 650ms (833 modules)
+ GET /bookshelf 200 in 928ms
+ ✓ Compiled /favicon.ico in 255ms (490 modules)
+ GET /favicon.ico 200 in 351ms
+ ✓ Compiled in 342ms (908 modules)
+ ✓ Compiled in 235ms (893 modules)
+ ✓ Compiled in 161ms (893 modules)
+ ✓ Compiled in 121ms (893 modules)
+ ⨯ ./src/components/AddBookModal.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from /Users/mohshima/Desktop/geminicli/gemini-reading-nook/src/components/AddBookModal.tsx
+    1: No such file or directory (os error 2)
+
+Import trace for requested module:
+./src/components/AddBookModal.tsx
+./src/app/bookshelf/page.tsx
+ ⨯ ./src/components/AddBookModal.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from /Users/mohshima/Desktop/geminicli/gemini-reading-nook/src/components/AddBookModal.tsx
+    1: No such file or directory (os error 2)
+
+Import trace for requested module:
+./src/components/AddBookModal.tsx
+./src/app/bookshelf/page.tsx
+ ⨯ ./src/components/AddBookModal.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from /Users/mohshima/Desktop/geminicli/gemini-reading-nook/src/components/AddBookModal.tsx
+    1: No such file or directory (os error 2)
+
+Import trace for requested module:
+./src/components/AddBookModal.tsx
+./src/app/bookshelf/page.tsx
+ ✓ Compiled in 179ms (893 modules)
+ GET /bookshelf 200 in 247ms
+ ✓ Compiled /favicon.ico in 164ms (520 modules)
+ GET /favicon.ico 200 in 227ms
+ ✓ Compiled /_not-found in 293ms (915 modules)
+ GET /placeholder.jpg 404 in 416ms
+ GET /placeholder.jpg 404 in 46ms
+ ✓ Compiled in 255ms (893 modules)
+ ✓ Compiled in 94ms (893 modules)
+ GET /bookshelf 200 in 229ms
+ ✓ Compiled in 359ms (893 modules)
+ ✓ Compiled / in 151ms (904 modules)
+ GET / 200 in 330ms
+ ✓ Compiled /favicon.ico in 113ms (530 modules)
+ GET /favicon.ico 200 in 176ms
+ GET /bookshelf 200 in 171ms
+ ✓ Compiled in 383ms (902 modules)
+ GET /bookshelf 200 in 234ms
+ GET /bookshelf 200 in 73ms
+ ✓ Compiled /favicon.ico in 103ms (524 modules)
+ GET /favicon.ico 200 in 181ms
+ GET /favicon.ico 200 in 3ms
+ GET /favicon.ico 200 in 3ms
+ ✓ Compiled in 186ms (902 modules)
+ ✓ Compiled in 81ms (902 modules)
+ GET /bookshelf 200 in 236ms
